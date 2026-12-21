@@ -1,0 +1,15 @@
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.log
+*.jou
+*.wcfg
+dfx_runtime.txt
+
+# Duplicate downloaded documentation package
+riscv-readme-and-images/
+riscv-readme-and-images.zip
